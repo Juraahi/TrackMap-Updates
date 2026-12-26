@@ -1,8 +1,8 @@
 {
-  "version": "1.1.0",
-  "build": 2,
+  "version": "1.2.0",
+  "build": 3,
   "notes": [
-    "Barre de navigation transparente",
-    "Amélioration de l'affichage sur Android"
+    "Détection automatique des mises à jour",
+    "Téléchargement depuis Proton Drive"
   ]
 }
