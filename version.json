@@ -1,0 +1,8 @@
+{
+  "version": "1.1.0",
+  "build": 2,
+  "notes": [
+    "Barre de navigation transparente",
+    "Amélioration de l'affichage sur Android"
+  ]
+}
